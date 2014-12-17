@@ -7,7 +7,7 @@ We make sure it is up to you to choose which components you want to skin, but we
 **If you want to change just one component:**
 <br>You can just change the `skinClass` attribute:
 ``` MXML
-<s:RadioButton label="Test 2" selected="true" skinClass="flatSpark.skins.RadioButtonSkin"/> 
+<s:RadioButton label="Test 2" selected="true" skinClass="flatspark.skins.RadioButtonSkin"/> 
 ```
 This way you can have as many different skins as you wish in your application, if that's what you need.
 
@@ -15,7 +15,7 @@ This way you can have as many different skins as you wish in your application, i
 <br>You just need to add a CSS rule:
 ``` CSS
 s|RadioButton {
-    skinClass: ClassReference("flatSpark.skins.RadioButtonSkin");
+    skinClass: ClassReference("flatspark.skins.RadioButtonSkin");
 } 
 ```
 The CSS definition follows Flex rules, so if you define it in a global CSS it will change **all** your spark components with the chosen skin.
