@@ -1,3 +1,8 @@
+# FlatSpark was donated to Apache Flex
+**All the information in this wiki is outdated**, if you want to get updated information on how to use FlatSpark you should check Flex's official wiki [here](https://cwiki.apache.org/confluence/display/FLEX/Using+FlatSpark+skins)
+
+***
+
 ##1. Add the [.swc](https://github.com/akamud/FlatSpark/raw/master/FlatSparkSkin/bin/FlatSparkSkin.swc) to your project.
 Just add the .swc file to your project just like any other Flex library. [More information](http://help.adobe.com/en_US/flashbuilder/using/WSe4e4b720da9dedb5-1a92eab212e75b9d8b2-7ffe.html#WSe4e4b720da9dedb5-1a92eab212e75b9d8b2-7ff7)
 
